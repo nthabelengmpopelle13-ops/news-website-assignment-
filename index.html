@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus News | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+  <style>
+    /* Responsive Video */
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      overflow: hidden;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      background: #000;
+    }
+
+    .video-wrapper video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 0;
+    }
+
+    .video-message {
+    
+      border-left: 4px solid #c40000;
+      padding: 16px;
+      border-radius: 10px;
+      margin-bottom: 34px;
+    }
+
+    .video-message h3 {
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+
+    .video-message p {
+      margin: 0;
+      line-height: 1.7;
+      color: #dbd9d9;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Breaking News -->
+  <div class="ticker-bar">
+    <div class="ticker-label">⚡ BREAKING</div>
+    <div class="ticker-wrap">
+      <div class="ticker-track">
+        <span>Community leaders launch new youth innovation hub in Maseru ●</span>
+        <span>Local business summit attracts entrepreneurs from across Southern Africa ●</span>
+        <span>New health campaign aims to improve public awareness in rural districts ●</span>
+        <span>Sports development programme opens new training opportunities for young athletes ●</span>
+        <span>Technology expo highlights student creativity and digital solutions ●</span>
+        <span>Community leaders launch new youth innovation hub in Maseru ●</span>
+        <span>Local business summit attracts entrepreneurs from across Southern Africa ●</span>
+        <span>New health campaign aims to improve public awareness in rural districts ●</span>
+        <span>Sports development programme opens new training opportunities for young athletes ●</span>
+        <span>Technology expo highlights student creativity and digital solutions ●</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-box">N</span>
+        <span class="logo-text">NEXUS</span>
+        <span class="logo-tag">NEWS</span>
+      </div>
+      <div class="header-center">
+        <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Search stories, topics, people..." />
+          <button onclick="searchNews()">🔍</button>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="header-date">Saturday, 21 March 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <button class="hamburger" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="article.html">Article</a></li>
+        <li><a href="multimedia.html">Multimedia</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#" onclick="subscribeMessage(event)">Subscribe</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Topic Strip -->
+  <div class="topic-strip">
+    <div class="topic-inner">
+      <span class="topic-label">TRENDING:</span>
+      <a href="#">Youth Innovation</a>
+      <a href="#">Business Summit</a>
+      <a href="#">Health Awareness</a>
+      <a href="#">Digital Learning</a>
+      <a href="#">Football Development</a>
+      <a href="#">Media Stories</a>
+      <a href="#">Community Events</a>
+      <a href="#">Local Economy</a>
+    </div>
+  </div>
+
+  <!-- Top News -->
+  <section class="top-news">
+    <div class="container">
+      <div class="top-news-grid">
+        <!-- Main Story -->
+        <article class="top-story searchable" data-category="community top story maseru youth innovation">
+          <div class="top-story-img">
+             <img src="images/m.jpg" alt="World news 1">
+            <div class="story-overlay">
+              <span class="badge red">Top Story</span>
+              <h1><a href="article.html">Maseru Youth Innovation Hub Opens New Doors for Student Entrepreneurs and Digital Creators</a></h1>
+              <div class="story-meta">
+                <span class="author">By Staff Reporter</span>
+                <span>21 Mar 2026</span>
+                <span>Community</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Side Stories -->
+        <div class="side-stories">
+          <article class="side-story searchable" data-category="technology tech students digital expo">
+            <div class="side-img">
+               <img src="images/t4.jpg" alt="World news 1">
+              <span class="badge gold overlay-badge">Tech</span>
+            </div>
+            <div class="side-body">
+              <h3><a href="article.html">Students showcase practical digital solutions at regional technology expo</a></h3>
+              <p class="side-date">20 Mar 2026</p>
+            </div>
+          </article>
+
+          <article class="side-story searchable" data-category="business entrepreneurs summit local business">
+            <div class="side-img">
+               <img src="images/b2.jpg" alt="World news 1">
+              <span class="badge red overlay-badge">Business</span>
+            </div>
+            <div class="side-body">
+              <h3><a href="article.html">Local entrepreneurs discuss growth strategies at Southern Africa business summit</a></h3>
+              <p class="side-date">21 Mar 2026</p>
+            </div>
+          </article>
+
+          <article class="side-story searchable" data-category="sport sports youth football athletes">
+            <div class="side-img">
+               <img src="images/s2.jpg" alt="World news 1">
+              <span class="badge gold overlay-badge">Sport</span>
+            </div>
+            <div class="side-body">
+              <h3><a href="article.html">Youth football programme creates fresh opportunities for talented athletes</a></h3>
+              <p class="side-date">19 Mar 2026</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Section -->
+  <section class="latest-section">
+    <div class="container">
+      <div class="content-sidebar-layout">
+        <div class="main-col">
+          <div class="section-label">Latest News</div>
+          <div class="news-grid-3">
+            <!-- News Cards Here ... same as original, skipped for brevity -->
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Featured Video -->
+          <div class="section-label">Featured Video</div>
+          <div class="video-wrapper">
+            <video controls>
+              <source src="videos/iran1.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <div class="video-message">
+            <h3>Trump Warns Iran Over Key Oil Shipping Route</h3>
+            <p>
+              This video covers the latest tensions after Donald Trump warned that Iran must reopen the Strait of Hormuz, a major global oil shipping route. The situation has raised international concern over trade disruption, regional security and possible military escalation.
+            </p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- More Stories and Gallery ... same as original, skipped for brevity -->
+
+        </div>
+
+        <!-- Sidebar ... same as original -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer ... same as original -->
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+
+  <script>
+    function toggleNav() {
+      document.getElementById("navLinks").classList.toggle("open");
+    }
+
+    window.addEventListener("scroll", () => {
+      document.getElementById("backTop").classList.toggle("visible", window.scrollY > 400);
+    });
+
+    function subscribeMessage(event) {
+      event.preventDefault();
+      alert("You have subscribed");
+    }
+
+    function searchNews() {
+      const input = document.getElementById("searchInput").value.toLowerCase().trim();
+      const items = document.querySelectorAll(".searchable");
+      items.forEach(item => {
+        const text = item.innerText.toLowerCase();
+        const category = item.getAttribute("data-category") || "";
+        if (input === "" || text.includes(input) || category.includes(input)) {
+          item.style.display = "";
+        } else {
+          item.style.display = "none";
+        }
+      });
+    }
+
+    document.getElementById("searchInput").addEventListener("keyup", function(event) {
+      if (event.key === "Enter") {
+        searchNews();
+      }
+    });
+  </script>
+
+</body>
+</html>

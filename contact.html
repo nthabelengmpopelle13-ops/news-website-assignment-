@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus News | Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Breaking News -->
+  <div class="ticker-bar">
+    <div class="ticker-label">⚡ BREAKING</div>
+    <div class="ticker-wrap">
+      <div class="ticker-track">
+        <span>Community leaders launch a new youth innovation hub ●</span>
+        <span>Health outreach programme expands to rural areas ●</span>
+        <span>Business forum highlights investment opportunities ●</span>
+        <span>Education reform discussions continue nationwide ●</span>
+        <span>Technology expo celebrates student ideas ●</span>
+
+        <span>Community leaders launch a new youth innovation hub ●</span>
+        <span>Health outreach programme expands to rural areas ●</span>
+        <span>Business forum highlights investment opportunities ●</span>
+        <span>Education reform discussions continue nationwide ●</span>
+        <span>Technology expo celebrates student ideas ●</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-box">🌍</span>
+        <span class="logo-text">Nexus News</span>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Search stories..." />
+        <button>🔍</button>
+      </div>
+
+      <div class="header-date">Saturday, 21 March 2026</div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <button class="hamburger" onclick="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="article.html">Article</a>
+        <a href="multimedia.html">Multimedia</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="#">Subscribe</a>
+        <a href="#">Newsletter</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Topic Strip -->
+  <div class="topic-strip">
+    <div class="topic-inner">
+      <span class="topic-label">HOT TOPICS</span>
+      <a href="#">World</a>
+      <a href="#">Politics</a>
+      <a href="#">Tech</a>
+      <a href="#">Health</a>
+      <a href="#">Business</a>
+      <a href="#">Sport</a>
+      <a href="#">Culture</a>
+      <a href="#">Education</a>
+    </div>
+  </div>
+
+  <!-- Banner -->
+  <section class="page-banner">
+    <h1>Contact Nexus News</h1>
+    <p>Send us your story ideas, questions, feedback, or partnership requests.</p>
+  </section>
+
+  <!-- Breadcrumb -->
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <span class="cur">Contact</span>
+    </div>
+  </div>
+
+  <!-- Contact Layout -->
+  <section class="container">
+    <div class="contact-layout">
+
+      <!-- Form -->
+      <div>
+        <div class="section-label">Get In Touch</div>
+
+        <div class="success-msg" id="successMsg">
+          Your message has been sent successfully.
+        </div>
+
+        <form class="contact-form" onsubmit="return handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="Enter first name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Enter last name" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="Enter email address" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" required>
+                <option value="">Choose subject</option>
+                <option>General Inquiry</option>
+                <option>News Tip</option>
+                <option>Advertising</option>
+                <option>Partnership</option>
+                <option>Feedback</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <label class="checkbox-label">
+            <input type="checkbox" required />
+            I agree to the processing of my information for communication purposes.
+          </label>
+
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="contact-sidebar">
+        <div class="office-card">
+          <h3>Main Office</h3>
+          <div class="office-detail"><strong>Address</strong><span>123 Media Street, Maseru, Lesotho</span></div>
+          <div class="office-detail"><strong>Phone</strong><span>+266 5000 1234</span></div>
+          <div class="office-detail"><strong>Email</strong><span>info@nexusnews.com</span></div>
+          <div class="office-detail"><strong>Hours</strong><span>Mon - Fri, 8:00 AM - 5:00 PM</span></div>
+        </div>
+
+        <div class="office-card">
+          <h3>Editorial Desk</h3>
+          <div class="office-detail"><strong>Email</strong><span>editor@nexusnews.com</span></div>
+          <div class="office-detail"><strong>Tips</strong><span>tips@nexusnews.com</span></div>
+          <div class="office-detail"><strong>Desk</strong><span>24/7 news monitoring and updates</span></div>
+        </div>
+
+        <div class="office-card">
+          <h3>Follow Us</h3>
+          <div class="social-row">
+            <a href="#" class="soc-btn">f</a>
+            <a href="#" class="soc-btn">𝕏</a>
+            <a href="#" class="soc-btn">▶</a>
+            <a href="#" class="soc-btn">in</a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="container team-section">
+    <div class="section-label">Meet Our Team</div>
+
+    <div class="team-grid">
+      <article class="team-card">
+        <div class="team-photo">👩</div>
+        <div class="team-card-body">
+          <h4>Lerato Mokoena</h4>
+          <p class="team-role">Editor-in-Chief</p>
+          <p class="team-bio">Leads the editorial direction and ensures quality reporting across all desks.</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-photo">👨</div>
+        <div class="team-card-body">
+          <h4>Thabo Nthunya</h4>
+          <p class="team-role">Senior Reporter</p>
+          <p class="team-bio">Covers politics, governance, and public affairs with in-depth reporting.</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-photo">👩‍💻</div>
+        <div class="team-card-body">
+          <h4>Mpho Khaketla</h4>
+          <p class="team-role">Digital Producer</p>
+          <p class="team-bio">Manages multimedia stories, website publishing, and audience engagement.</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-photo">👨‍💼</div>
+        <div class="team-card-body">
+          <h4>Kabelo Nthite</h4>
+          <p class="team-role">Business Correspondent</p>
+          <p class="team-bio">Reports on markets, entrepreneurship, development, and local business trends.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo footer-logo">
+            <span class="logo-box">🌍</span>
+            <span class="logo-text">Nexus News</span>
+          </div>
+          <p>
+            Nexus News is a modern digital news platform delivering trusted stories, multimedia reporting, and fresh updates across major topics.
+          </p>
+          <div class="social-row">
+            <a href="#" class="soc-btn">f</a>
+            <a href="#" class="soc-btn">𝕏</a>
+            <a href="#" class="soc-btn">▶</a>
+            <a href="#" class="soc-btn">in</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sections</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="article.html">Article</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Topics</h4>
+          <ul class="footer-links">
+            <li><a href="#">Technology</a></li>
+            <li><a href="#">Business</a></li>
+            <li><a href="#">Health</a></li>
+            <li><a href="#">World</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Nexus News. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top -->
+  <button class="back-top" id="backTop" onclick="scrollToTop()">▲</button>
+
+  <script>
+    function toggleNav() {
+      document.getElementById("navLinks").classList.toggle("open");
+    }
+
+    function scrollToTop() {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    }
+
+    window.addEventListener("scroll", function () {
+      const backTop = document.getElementById("backTop");
+      if (window.scrollY > 300) {
+        backTop.classList.add("visible");
+      } else {
+        backTop.classList.remove("visible");
+      }
+    });
+
+    function handleSubmit(event) {
+      event.preventDefault();
+      document.getElementById("successMsg").style.display = "block";
+      event.target.reset();
+      window.scrollTo({ top: 250, behavior: "smooth" });
+      return false;
+    }
+  </script>
+
+</body>
+</html>

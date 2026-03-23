@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus News | Categories</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Breaking News -->
+  <div class="ticker-bar">
+    <div class="ticker-label">⚡ BREAKING</div>
+    <div class="ticker-wrap">
+      <div class="ticker-track">
+        <span>Community leaders launch new youth innovation hub in Maseru ●</span>
+        <span>Business summit explores new investment opportunities ●</span>
+        <span>Health campaign expands to more rural communities ●</span>
+        <span>Technology expo showcases student innovations ●</span>
+        <span>Sports development programme supports local talent ●</span>
+
+        <span>Community leaders launch new youth innovation hub in Maseru ●</span>
+        <span>Business summit explores new investment opportunities ●</span>
+        <span>Health campaign expands to more rural communities ●</span>
+        <span>Technology expo showcases student innovations ●</span>
+        <span>Sports development programme supports local talent ●</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-box">N</span>
+        <span class="logo-text">NEXUS</span>
+        <span class="logo-tag">NEWS</span>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Search stories, topics, people..." />
+        <button>🔍</button>
+      </div>
+
+      <div class="header-date">Saturday, 21 March 2026</div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <button class="hamburger" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="categories.html" class="active">Categories</a>
+        <a href="#world">World</a>
+        <a href="#business">Business</a>
+        <a href="#technology">Technology</a>
+        <a href="#sport">Sport</a>
+        <a href="multimedia.html">Videos</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="#">Subscribe</a>
+        <a href="#">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Topic Strip -->
+  <div class="topic-strip">
+    <div class="topic-inner">
+      <span class="topic-label">TOPICS:</span>
+      <a href="#world">World</a>
+      <a href="#politics">Politics</a>
+      <a href="#business">Business</a>
+      <a href="#technology">Technology</a>
+      <a href="#sport">Sport</a>
+      <a href="#health">Health</a>
+      <a href="#education">Education</a>
+      <a href="#entertainment">Entertainment</a>
+    </div>
+  </div>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <h1>News Categories</h1>
+    <p>Explore the latest reports across different sections and topics.</p>
+  </section>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <span class="cur">Categories</span>
+    </div>
+  </div>
+
+  <!-- Categories Content -->
+  <section class="latest-section">
+    <div class="container">
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-tab active" onclick="showCategory('all', this)">All</button>
+        <button class="filter-tab" onclick="showCategory('world', this)">World</button>
+        <button class="filter-tab" onclick="showCategory('politics', this)">Politics</button>
+        <button class="filter-tab" onclick="showCategory('business', this)">Business</button>
+        <button class="filter-tab" onclick="showCategory('technology', this)">Technology</button>
+        <button class="filter-tab" onclick="showCategory('sport', this)">Sport</button>
+        <button class="filter-tab" onclick="showCategory('health', this)">Health</button>
+      </div>
+
+      <!-- All -->
+      <div class="cat-section visible" id="all">
+        <div class="news-grid-4">
+          <article class="news-card small-card">
+            <div class="nc-img">
+        <img src="images/w1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">World</span>
+      </div>
+
+            <div class="nc-body">
+              <h3><a href="article.html">International dialogue focuses on cooperation and development goals</a></h3>
+              <p>Leaders emphasized stronger partnerships and regional stability.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>21 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card small-card">
+            <div class="nc-img">
+        <img src="images/t1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Technology</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Policy debate draws attention to governance and reform priorities</a></h3>
+              <p>Officials discussed accountability and long-term national planning.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>20 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card small-card">
+            <div class="nc-img">
+        <img src="images/b1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Business</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Small enterprises seek growth through innovation and investment</a></h3>
+              <p>Business owners are looking at digital tools and partnerships.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>20 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card small-card">
+            <div class="nc-img">
+        <img src="images/t4.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Technology</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Digital learning tools improve student access and engagement</a></h3>
+              <p>Institutions continue adopting practical and interactive platforms.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>19 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card small-card">
+            <div class="nc-img">
+        <img src="images/s3.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Sports</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Local teams prepare for upcoming regional competitions</a></h3>
+              <p>Training camps are focused on performance and discipline.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>18 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card small-card">
+            <div class="nc-img">
+        <img src="images/h1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Health</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Health outreach teams expand awareness in underserved areas</a></h3>
+              <p>Communities are receiving more screenings and educational support.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>18 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card small-card">
+            <div class="nc-img">
+        <img src="images/ed1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Education</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Schools strengthen digital literacy through modern classroom projects</a></h3>
+              <p>Learners are gaining confidence in research and communication skills.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>17 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card small-card">
+            <div class="nc-img">
+        <img src="images/ent.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Entertainment</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Creative festival celebrates music, performance and storytelling</a></h3>
+              <p>The event showcased artistic talent and cultural identity.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>17 Mar 2026</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- World -->
+      <div class="cat-section" id="world">
+        <div class="section-label">World News</div>
+        <div class="news-grid-3">
+          <article class="news-card">
+           <div class="nc-img">
+        <img src="images/w1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">World</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Global summit highlights development partnerships and cooperation</a></h3>
+              <p>Delegates discussed strategies to improve economic ties and shared priorities.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>21 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/w2.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">World</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">International education partnerships expand learning opportunities</a></h3>
+              <p>More institutions are forming links to support exchange and research.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>20 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+           <div class="nc-img">
+        <img src="images/w3.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">World</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Regional cooperation projects focus on youth development initiatives</a></h3>
+              <p>Officials say cross-border support can create stronger outcomes for communities.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>19 Mar 2026</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Politics -->
+      <div class="cat-section" id="politics">
+        <div class="section-label">Politics</div>
+        <div class="news-grid-3">
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/p1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Politics</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Policy discussions center on accountability and public trust</a></h3>
+              <p>Leaders say reform efforts must focus on transparency and better service delivery.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>20 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/p2.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Politics</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">National debate raises questions about governance priorities</a></h3>
+              <p>Analysts say the discussion may shape future reform plans and public expectations.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>19 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/pe.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Politics</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Civic engagement campaigns encourage stronger public participation</a></h3>
+              <p>Community groups continue promoting awareness of democratic processes.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>18 Mar 2026</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Business -->
+      <div class="cat-section" id="business">
+        <div class="section-label">Business</div>
+        <div class="news-grid-3">
+          <article class="news-card">
+           <div class="nc-img">
+        <img src="images/b1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Business</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Entrepreneurs discuss scaling small businesses through technology</a></h3>
+              <p>Experts say innovation remains key to improving competitiveness and sustainability.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>20 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/b2.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Business</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Investment summit promotes new opportunities for regional trade</a></h3>
+              <p>Participants highlighted finance, youth entrepreneurship and market expansion.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>21 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/b3.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Business</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Young founders pitch practical ideas at enterprise development forum</a></h3>
+              <p>Programmes are helping startups build confidence and attract support.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>19 Mar 2026</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Technology -->
+      <div class="cat-section" id="technology">
+        <div class="section-label">Technology</div>
+        <div class="news-grid-3">
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/t1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Technology</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Digital platforms reshape learning experiences for students</a></h3>
+              <p>Schools are using practical tools to encourage stronger classroom engagement.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>19 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/t2.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Technology</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Students demonstrate creative software solutions at local expo</a></h3>
+              <p>The event highlighted problem-solving skills and emerging digital talent.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>20 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/t4.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Technology</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Innovation labs support coding, design and digital entrepreneurship</a></h3>
+              <p>New creative spaces are helping young people build practical experience.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>18 Mar 2026</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Sport -->
+      <div class="cat-section" id="sport">
+        <div class="section-label">Sport</div>
+        <div class="news-grid-3">
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/s1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Sport</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Athletes intensify preparations for major regional competitions</a></h3>
+              <p>Coaches say discipline and fitness remain crucial to performance.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>18 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/s2.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Sport</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Youth football development creates opportunities for rising talent</a></h3>
+              <p>Training programmes are helping more young players compete at higher levels.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>19 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/s3.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Sport</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Community tournaments boost participation and sportsmanship</a></h3>
+              <p>Organisers say local events are important for discipline and teamwork.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>17 Mar 2026</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Health -->
+      <div class="cat-section" id="health">
+        <div class="section-label">Health</div>
+        <div class="news-grid-3">
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/h1.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Health</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Outreach teams increase awareness campaigns in rural communities</a></h3>
+              <p>Health workers are focusing on education, prevention and accessible services.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>18 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="nc-img">
+        <img src="images/h2.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Health</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Clinics strengthen preventive care through public education efforts</a></h3>
+              <p>Officials say early awareness can help reduce pressure on health systems.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>17 Mar 2026</span></div>
+            </div>
+          </article>
+
+          <article class="news-card">
+           <div class="nc-img">
+        <img src="images/h3.jpg" alt="World news 1">
+        <span class="badge red overlay-badge">Health</span>
+      </div>
+            <div class="nc-body">
+              <h3><a href="article.html">Community health partnerships focus on stronger wellness support</a></h3>
+              <p>Local organisations are collaborating to improve outreach and screening access.</p>
+              <div class="nc-meta"><span class="auth">By Staff</span><span>16 Mar 2026</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+     
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo footer-logo">
+            <span class="logo-box">N</span>
+            <span class="logo-text">NEXUS</span>
+            <span class="logo-tag">NEWS</span>
+          </div>
+          <p>Delivering accurate, in-depth reporting on the stories that shape communities, business, technology and society.</p>
+          <div class="social-row">
+            <a href="#" class="soc-btn">f</a>
+            <a href="#" class="soc-btn">𝕏</a>
+            <a href="#" class="soc-btn">📷</a>
+            <a href="#" class="soc-btn">▶</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Recent Articles</h4>
+          <ul class="footer-links">
+            <li><a href="article.html">Innovation hub opens in Maseru</a></li>
+            <li><a href="article.html">Business forum supports growth</a></li>
+            <li><a href="article.html">Health outreach expands regionally</a></li>
+            <li><a href="article.html">Students shine at tech expo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sections</h4>
+          <ul class="footer-links">
+            <li><a href="#world">World</a></li>
+            <li><a href="#business">Business</a></li>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#sport">Sport</a></li>
+            <li><a href="multimedia.html">Videos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">About Nexus</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Nexus News. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+
+  <script>
+    function toggleNav() {
+      document.getElementById("navLinks").classList.toggle("open");
+    }
+
+    window.addEventListener("scroll", () => {
+      document.getElementById("backTop").classList.toggle("visible", window.scrollY > 400);
+    });
+
+    function showCategory(categoryId, btn) {
+      const sections = document.querySelectorAll('.cat-section');
+      const tabs = document.querySelectorAll('.filter-tab');
+
+      sections.forEach(section => {
+        section.classList.remove('visible');
+      });
+
+      tabs.forEach(tab => {
+        tab.classList.remove('active');
+      });
+
+      document.getElementById(categoryId).classList.add('visible');
+      btn.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
